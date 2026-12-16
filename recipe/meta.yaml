@@ -8,8 +8,8 @@ package:
 source:
   url: https://ftp.gnu.org/gnu/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: 2a671e75fc207303bfe86a9a7223169c7669df0a8108ebdf1a7fe8cd2b88780b
-  patches:
-    - perllibdir.patch
+  #patches:
+  #  - perllibdir.patch
 
 build:
   number: 0
